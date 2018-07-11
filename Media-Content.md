@@ -6,6 +6,8 @@ To upload larger files (like PDFs), add them to the Amazon bucket and link there
 
 The theme automatically creates thumbnails from uploaded images for all default theme image sizes. However, the slider on the homepage is not part of the theme. Consequently, it doesn't resize images and the original will display. This makes it very important that all images destined to display in the slider have been optimized.
 
+All images should be JPGs unless transparency is absolutely necessary. *Quick Tip: If you need to include text in your image, RIOT's resizing does an incredible job of smoothing edges and preserving legibility. If you're working in AI, export your image at 300 DPI, then resize it to the correct size in RIOT.*
+
 ## Image Optimization
 
 It is best practice to optimize all images, regardless of their ultimate destination. However, the most important images are those used in the slider on the homepage, as they render at their original resolution. The preferred optimization method is using [RIOT](https://www.dropbox.com/s/vgbe2lw84qg7uk9/Riot-setup.exe?dl=1). For more information on why we use RIOT, a Mac alternative, and example images, [click here](https://github.com/hreilly/gvwire-site/tree/master/Image_Optimization).
