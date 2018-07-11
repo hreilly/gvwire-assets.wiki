@@ -4,4 +4,4 @@ Core Wordpress files and plugins can be updated safely. Before updating the core
 
 ## A post looks completely broken; what is going on?
 
-Go to the post and look through it carefully in the text editor, not the WYSIWYG. Frequently, this is caused by an accidental tag that didn't get closed, usually a hanging <div>. If you can't find it in Wordpress, copy the code to an editor like Visual Studio Code that looks for broken pairs.
+Go to the post and look through it carefully in the text editor, not the WYSIWYG. Frequently, this is caused by an accidental tag that didn't get closed, usually a hanging `<div>`. If you can't find it in Wordpress, copy the code to an editor like Visual Studio Code that looks for broken pairs.
