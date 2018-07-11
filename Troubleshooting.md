@@ -33,3 +33,5 @@ Here's an example of adding a live search/filter that relies on a new version of
 `</script>`
 
 [This article](https://stackoverflow.com/questions/1566595/can-i-use-multiple-versions-of-jquery-on-the-same-page) explains several approaches; because the only part of the site that relies on JQuery is in the header, simply defining `noConflict();` for the new version in the body is acceptable.
+
+It is recommended to keep your JQuery scripts in the body rather than linking to an external script.
