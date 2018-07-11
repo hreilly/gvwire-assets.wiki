@@ -32,4 +32,4 @@ Here's an example of adding a live search/filter that relies on a new version of
 `});`<br>
 `</script>`
 
-[This article](https://stackoverflow.com/questions/1566595/can-i-use-multiple-versions-of-jquery-on-the-same-page) explains a more in-depth process where you define variables for JQuery versions, though it seems to work consistently on the site by adding a single `noConflict();` function for the new library.
+[This article](https://stackoverflow.com/questions/1566595/can-i-use-multiple-versions-of-jquery-on-the-same-page) explains several approaches; because the only part of the site that relies on JQuery is in the header, simply defining `noConflict();` for the new version in the body is acceptable.
