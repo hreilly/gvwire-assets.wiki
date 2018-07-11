@@ -3,7 +3,7 @@
 There are a few things that can cause rendering issues with the site, and they usually have to do with automatic formatting in Wordpress. Because our authors rely on automatic formatting to speed up their writing process, we can't turn it off sitewide. This means it takes a little more vigilance to ensure code displays properly. Issues here tend to fall into three general categories.
 
 ### 1. Accidentally Copied Styling:
-Sometimes authors copy styling when they copy article content for their post. It looks normal in WYSIWYG, but you can usually see unnecessary tags in the visual editor. There are two approaches to fix this: one, clear all unnecessary styling by hand; or two, convert the content to plain text and add any desired styling back in.
+Sometimes authors copy styling when they copy article content for their post. It looks normal in WYSIWYG, but you can usually see unnecessary tags in the text editor. There are two approaches to fix this: one, clear all unnecessary styling by hand; or two, convert the content to plain text and add any desired styling back in.
 
 ### 2. WP Texturize/Automatic Paragraphs:
 One of the more systemic issues, this usually happens when code has been added and saved using the text editor, then later altered in the WYSIWYG. Go into the text editor and remove the broken styling, usually `<br>` tags. *Note: you can eliminate some of these issues by keeping CSS elements on single lines instead of using standard line-break formatting.*
