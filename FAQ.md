@@ -4,7 +4,7 @@ Core Wordpress files and plugins can be updated safely. Before updating the core
 
 ## Where should I add custom CSS?
 
-Because of the current site structure, it's best to add your CSS in the theme's custom CSS field. This can be found under Appearance>Theme Options>Custom Code.
+Because of the current site structure, CSS that affects the entire site should be added in the theme's custom CSS field. This can be found under Appearance>Theme Options>Custom Code. If your CSS only affects a single page, you can either link to an external style sheet or simply keep the styling in the text editor.
 
 ## I need to add pure HTML/CSS/JS to a post; how can I keep Wordpress from breaking it?
 
