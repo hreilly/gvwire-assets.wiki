@@ -1,8 +1,8 @@
 ## JQuery Versions and Variables
 
-As a general note, JQuery calls don't work on the site with the default $ - you have to explicitly name JQuery.
+As a general note, JQuery calls don't work on the site with the default $ - you have to explicitly name JQuery. 
 
-Because the template was built with an older version of JQuery (and the template can't be updated safely), you need to insert a `noConflict();` function when adding scripts that rely on a newer version.
+Because the template was built with an older version of JQuery, you need to insert a `noConflict();` function when adding scripts that rely on a newer version.
 
 Here's an example of adding a live search/filter that relies on a new version of JQuery:
 
@@ -18,3 +18,5 @@ Here's an example of adding a live search/filter that relies on a new version of
 &nbsp;&nbsp;&nbsp;&nbsp;`});`<br>
 `});`<br>
 `</script>`
+
+[This article](https://stackoverflow.com/questions/1566595/can-i-use-multiple-versions-of-jquery-on-the-same-page) explains a more in-depth process where you define variables for JQuery versions, though it seems to work consistently on the site by adding a single `noConflict();` function for the new library.
