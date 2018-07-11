@@ -1,0 +1,1 @@
+All articles are created as posts. Anything that isn't an article (or related media) should be created as a page.
