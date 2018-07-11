@@ -19,6 +19,12 @@ Sometimes, authors upload photos that haven't been properly optimized. This can 
 * Process it with RIOT, then save it following this naming convention: original_name_min.jpg.
 * Re-upload the image and exchange it for the original in the post editor (make sure to copy over any captions, descriptions, or alt text if they are not included in the image metadata).
 
+## Videos
+
+All GV Wire content is hosted on [Vimeo](https://vimeo.com/gvwire). Our theme relies on an older version of the Vimeo default embed. It's difficult for authors to remember the additional parameters they need to pass in the iframe url, so the [Vimbed](https://github.com/hreilly/vimbed) script was created to let them generate their own simple embed codes.
+
+The video embeds in the featured image space are made responsive by the theme. Any embed in the post body needs to be wrapped in a responsive div. Vimeo has a responsive embed option, but you'll also find a responsive wrapper code in the snippets folder.
+
 ## Podcasts
 
 Podcast files should be under 64MB to ensure optimal user experience. These files must be added directly to the server via FTP. We don't currently use an external podcast hosting provider. The feed is managed using Blubrry PowerPress.
