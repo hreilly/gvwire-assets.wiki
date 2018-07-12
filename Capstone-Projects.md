@@ -1,0 +1,5 @@
+## Who Runs California: Powers of Population
+
+This ArcGIS story map was constructed from voter data provided by Drew Phelps and featured in a [story written by Bill McEwen](http://gvwire.com/2018/05/07/who-runs-california-a-bakers-dozen-of-movers-shakers-blockers/). The additional research cited in the story map was compiled and synthesized as part of the map development process by Hannah Reilly. The map was built on open source GIS files of California counties. Database and shapefile edits were conducted in QGIS. Data display was manipulated in the ArcGIS web map viewer and included generating custom functions in the Arcade expression language. The raw web map can be viewed and downloaded [here](https://www.arcgis.com/home/item.html?id=30a956f28e9c44c19e170da37f60ba6e). You can also view the final product [here](https://www.arcgis.com/apps/MapSeries/index.html?appid=8fcf0ed9ea0b4c2798ea2d07d5c27ceb). 
+
+Initially, the project had been speced using JS and SVG, but the need to generate more complex statistics from basic data and create a compelling narrative purpose quickly evolved beyond this simplet implementation.
